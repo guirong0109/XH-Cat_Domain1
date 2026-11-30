@@ -1,6 +1,6 @@
 {
-  "checkedAt": "2026-11-23T10:32:09.212Z",
-  "lastRunAt": "2026-11-23T10:32:09.212Z",
+  "checkedAt": "2026-11-30T11:20:01.065Z",
+  "lastRunAt": "2026-11-30T11:20:01.065Z",
   "counts": {
     "ok": 7,
     "changed": 51,
@@ -16,7 +16,7 @@
         "duration",
         "level"
       ],
-      "checkedAt": "2026-11-23T10:32:09.212Z"
+      "checkedAt": "2026-11-30T11:20:01.065Z"
     },
     "https://elatih.hrdcorp.gov.my/courses-details/kursus-mysql-php-dan-html-memanipulasi-pangkalan-data-atas-talian": {
       "status": "changed",
@@ -26,7 +26,7 @@
         "duration",
         "level"
       ],
-      "checkedAt": "2026-11-23T10:32:09.212Z"
+      "checkedAt": "2026-11-30T11:20:01.065Z"
     },
     "https://elatih.hrdcorp.gov.my/courses-details/the-beginner-s-guide-to-excel": {
       "status": "changed",
@@ -36,7 +36,7 @@
         "duration",
         "level"
       ],
-      "checkedAt": "2026-11-23T10:32:09.212Z"
+      "checkedAt": "2026-11-30T11:20:01.065Z"
     },
     "https://elatih.hrdcorp.gov.my/courses-details/excel-pivot-tables": {
       "status": "changed",
@@ -46,7 +46,7 @@
         "duration",
         "level"
       ],
-      "checkedAt": "2026-11-23T10:32:09.212Z"
+      "checkedAt": "2026-11-30T11:20:01.065Z"
     },
     "https://elatih.hrdcorp.gov.my/courses-details/navigating-through-microsoft-power-bi": {
       "status": "changed",
@@ -56,7 +56,7 @@
         "duration",
         "level"
       ],
-      "checkedAt": "2026-11-23T10:32:09.212Z"
+      "checkedAt": "2026-11-30T11:20:01.065Z"
     },
     "https://elatih.hrdcorp.gov.my/courses-details/create-human-resources-analytical-dashboard-in-microsoft-power-bi": {
       "status": "changed",
@@ -66,7 +66,7 @@
         "duration",
         "level"
       ],
-      "checkedAt": "2026-11-23T10:32:09.212Z"
+      "checkedAt": "2026-11-30T11:20:01.065Z"
     },
     "https://elatih.hrdcorp.gov.my/courses-details/basic-statistics-for-practical-time-series-analysis": {
       "status": "changed",
@@ -76,7 +76,7 @@
         "duration",
         "level"
       ],
-      "checkedAt": "2026-11-23T10:32:09.212Z"
+      "checkedAt": "2026-11-30T11:20:01.065Z"
     },
     "https://elatih.hrdcorp.gov.my/courses-details/the-importance-of-statistical-data-analysis": {
       "status": "changed",
@@ -86,7 +86,7 @@
         "duration",
         "level"
       ],
-      "checkedAt": "2026-11-23T10:32:09.212Z"
+      "checkedAt": "2026-11-30T11:20:01.065Z"
     },
     "https://elatih.hrdcorp.gov.my/courses-details/chatgpt-course-improving-workplace-productivity-with-chatgpt": {
       "status": "changed",
@@ -96,7 +96,7 @@
         "duration",
         "level"
       ],
-      "checkedAt": "2026-11-23T10:32:09.212Z"
+      "checkedAt": "2026-11-30T11:20:01.065Z"
     },
     "https://elatih.hrdcorp.gov.my/courses-details/crafting-prompts-for-chatgpt-prompt-engineering": {
       "status": "changed",
@@ -106,7 +106,7 @@
         "duration",
         "level"
       ],
-      "checkedAt": "2026-11-23T10:32:09.212Z"
+      "checkedAt": "2026-11-30T11:20:01.065Z"
     },
     "https://elatih.hrdcorp.gov.my/courses-details/building-a-website-from-scratch-with-html-and-css": {
       "status": "changed",
@@ -116,7 +116,7 @@
         "duration",
         "level"
       ],
-      "checkedAt": "2026-11-23T10:32:09.212Z"
+      "checkedAt": "2026-11-30T11:20:01.065Z"
     },
     "https://elatih.hrdcorp.gov.my/courses-details/intensive-html-css-training": {
       "status": "changed",
@@ -126,37 +126,37 @@
         "duration",
         "level"
       ],
-      "checkedAt": "2026-11-23T10:32:09.212Z"
+      "checkedAt": "2026-11-30T11:20:01.065Z"
     },
     "https://www.tvet.gov.my/awam-kursus/kursus?id_kursus=45673": {
       "status": "ok",
       "changed": [],
-      "checkedAt": "2026-11-23T10:32:09.212Z"
+      "checkedAt": "2026-11-30T11:20:01.065Z"
     },
     "https://www.tvet.gov.my/awam-kursus/kursus?id_kursus=50984": {
       "status": "ok",
       "changed": [],
-      "checkedAt": "2026-11-23T10:32:09.212Z"
+      "checkedAt": "2026-11-30T11:20:01.065Z"
     },
     "https://www.tvet.gov.my/awam-kursus/kursus?id_kursus=911": {
       "status": "ok",
       "changed": [],
-      "checkedAt": "2026-11-23T10:32:09.212Z"
+      "checkedAt": "2026-11-30T11:20:01.065Z"
     },
     "https://www.tvet.gov.my/awam-kursus/kursus?id_kursus=43639": {
       "status": "ok",
       "changed": [],
-      "checkedAt": "2026-11-23T10:32:09.212Z"
+      "checkedAt": "2026-11-30T11:20:01.065Z"
     },
     "https://www.tvet.gov.my/awam-kursus/kursus?id_kursus=45085": {
       "status": "ok",
       "changed": [],
-      "checkedAt": "2026-11-23T10:32:09.212Z"
+      "checkedAt": "2026-11-30T11:20:01.065Z"
     },
     "https://www.tvet.gov.my/awam-kursus/kursus?id_kursus=34394": {
       "status": "ok",
       "changed": [],
-      "checkedAt": "2026-11-23T10:32:09.212Z"
+      "checkedAt": "2026-11-30T11:20:01.065Z"
     },
     "https://elatih.hrdcorp.gov.my/courses-details/create-beautiful-graphic-designs-like-a-pro-using-free-online-graphic-design-apps": {
       "status": "changed",
@@ -166,7 +166,7 @@
         "duration",
         "level"
       ],
-      "checkedAt": "2026-11-23T10:32:09.212Z"
+      "checkedAt": "2026-11-30T11:20:01.065Z"
     },
     "https://elatih.hrdcorp.gov.my/courses-details/communication-at-workplace": {
       "status": "changed",
@@ -176,7 +176,7 @@
         "duration",
         "level"
       ],
-      "checkedAt": "2026-11-23T10:32:09.212Z"
+      "checkedAt": "2026-11-30T11:20:01.065Z"
     },
     "https://elatih.hrdcorp.gov.my/courses-details/effective-communication": {
       "status": "changed",
@@ -186,7 +186,7 @@
         "duration",
         "level"
       ],
-      "checkedAt": "2026-11-23T10:32:09.212Z"
+      "checkedAt": "2026-11-30T11:20:01.065Z"
     },
     "https://elatih.hrdcorp.gov.my/courses-details/building-high-performing-teams": {
       "status": "changed",
@@ -196,7 +196,7 @@
         "duration",
         "level"
       ],
-      "checkedAt": "2026-11-23T10:32:09.212Z"
+      "checkedAt": "2026-11-30T11:20:01.065Z"
     },
     "https://elatih.hrdcorp.gov.my/courses-details/problem-solving-an-essential-21st-century-skill": {
       "status": "changed",
@@ -206,7 +206,7 @@
         "duration",
         "level"
       ],
-      "checkedAt": "2026-11-23T10:32:09.212Z"
+      "checkedAt": "2026-11-30T11:20:01.065Z"
     },
     "https://elatih.hrdcorp.gov.my/courses-details/problem-solving-through-creative-thinking": {
       "status": "changed",
@@ -216,7 +216,7 @@
         "duration",
         "level"
       ],
-      "checkedAt": "2026-11-23T10:32:09.212Z"
+      "checkedAt": "2026-11-30T11:20:01.065Z"
     },
     "https://elatih.hrdcorp.gov.my/courses-details/customer-service-basics": {
       "status": "changed",
@@ -226,7 +226,7 @@
         "duration",
         "level"
       ],
-      "checkedAt": "2026-11-23T10:32:09.212Z"
+      "checkedAt": "2026-11-30T11:20:01.065Z"
     },
     "https://elatih.hrdcorp.gov.my/courses-details/understanding-ux-and-website-usability": {
       "status": "changed",
@@ -236,7 +236,7 @@
         "duration",
         "level"
       ],
-      "checkedAt": "2026-11-23T10:32:09.212Z"
+      "checkedAt": "2026-11-30T11:20:01.065Z"
     },
     "https://elatih.hrdcorp.gov.my/courses-details/user-testing-and-ux-audit": {
       "status": "changed",
@@ -246,7 +246,7 @@
         "duration",
         "level"
       ],
-      "checkedAt": "2026-11-23T10:32:09.212Z"
+      "checkedAt": "2026-11-30T11:20:01.065Z"
     },
     "https://elatih.hrdcorp.gov.my/courses-details/copywriting-write-copy-that-sells": {
       "status": "changed",
@@ -256,7 +256,7 @@
         "duration",
         "level"
       ],
-      "checkedAt": "2026-11-23T10:32:09.212Z"
+      "checkedAt": "2026-11-30T11:20:01.065Z"
     },
     "https://elatih.hrdcorp.gov.my/courses-details/english-for-business-writing": {
       "status": "changed",
@@ -266,7 +266,7 @@
         "duration",
         "level"
       ],
-      "checkedAt": "2026-11-23T10:32:09.212Z"
+      "checkedAt": "2026-11-30T11:20:01.065Z"
     },
     "https://elatih.hrdcorp.gov.my/courses-details/seo-strategies": {
       "status": "changed",
@@ -276,7 +276,7 @@
         "duration",
         "level"
       ],
-      "checkedAt": "2026-11-23T10:32:09.212Z"
+      "checkedAt": "2026-11-30T11:20:01.065Z"
     },
     "https://elatih.hrdcorp.gov.my/courses-details/on-page-seo": {
       "status": "changed",
@@ -286,12 +286,12 @@
         "duration",
         "level"
       ],
-      "checkedAt": "2026-11-23T10:32:09.212Z"
+      "checkedAt": "2026-11-30T11:20:01.065Z"
     },
     "https://www.tvet.gov.my/awam-kursus/kursus?id_kursus=48887": {
       "status": "ok",
       "changed": [],
-      "checkedAt": "2026-11-23T10:32:09.212Z"
+      "checkedAt": "2026-11-30T11:20:01.065Z"
     },
     "https://elatih.hrdcorp.gov.my/courses-details/basics-of-project-management": {
       "status": "changed",
@@ -301,7 +301,7 @@
         "duration",
         "level"
       ],
-      "checkedAt": "2026-11-23T10:32:09.212Z"
+      "checkedAt": "2026-11-30T11:20:01.065Z"
     },
     "https://elatih.hrdcorp.gov.my/courses-details/project-management-the-fundamental": {
       "status": "changed",
@@ -311,7 +311,7 @@
         "duration",
         "level"
       ],
-      "checkedAt": "2026-11-23T10:32:09.212Z"
+      "checkedAt": "2026-11-30T11:20:01.065Z"
     },
     "https://elatih.hrdcorp.gov.my/courses-details/business-process-improvement-techniques": {
       "status": "changed",
@@ -321,7 +321,7 @@
         "duration",
         "level"
       ],
-      "checkedAt": "2026-11-23T10:32:09.212Z"
+      "checkedAt": "2026-11-30T11:20:01.065Z"
     },
     "https://elatih.hrdcorp.gov.my/courses-details/financial-statement-course-analyzing-the-components-of-company-financial-statements": {
       "status": "changed",
@@ -331,7 +331,7 @@
         "duration",
         "level"
       ],
-      "checkedAt": "2026-11-23T10:32:09.212Z"
+      "checkedAt": "2026-11-30T11:20:01.065Z"
     },
     "https://elatih.hrdcorp.gov.my/courses-details/financial-statement-analysis-and-organization-s-decision-making": {
       "status": "changed",
@@ -341,7 +341,7 @@
         "duration",
         "level"
       ],
-      "checkedAt": "2026-11-23T10:32:09.212Z"
+      "checkedAt": "2026-11-30T11:20:01.065Z"
     },
     "https://elatih.hrdcorp.gov.my/courses-details/analysis-of-financial-statement-of-companies": {
       "status": "changed",
@@ -351,7 +351,7 @@
         "duration",
         "level"
       ],
-      "checkedAt": "2026-11-23T10:32:09.212Z"
+      "checkedAt": "2026-11-30T11:20:01.065Z"
     },
     "https://elatih.hrdcorp.gov.my/courses-details/budgeting": {
       "status": "changed",
@@ -361,7 +361,7 @@
         "duration",
         "level"
       ],
-      "checkedAt": "2026-11-23T10:32:09.212Z"
+      "checkedAt": "2026-11-30T11:20:01.065Z"
     },
     "https://elatih.hrdcorp.gov.my/courses-details/budgeting-for-better-finances": {
       "status": "changed",
@@ -371,7 +371,7 @@
         "duration",
         "level"
       ],
-      "checkedAt": "2026-11-23T10:32:09.212Z"
+      "checkedAt": "2026-11-30T11:20:01.065Z"
     },
     "https://elatih.hrdcorp.gov.my/courses-details/auditing": {
       "status": "changed",
@@ -381,7 +381,7 @@
         "duration",
         "level"
       ],
-      "checkedAt": "2026-11-23T10:32:09.212Z"
+      "checkedAt": "2026-11-30T11:20:01.065Z"
     },
     "https://elatih.hrdcorp.gov.my/courses-details/fundamentals-of-bookkeeping": {
       "status": "changed",
@@ -391,7 +391,7 @@
         "duration",
         "level"
       ],
-      "checkedAt": "2026-11-23T10:32:09.212Z"
+      "checkedAt": "2026-11-30T11:20:01.065Z"
     },
     "https://elatih.hrdcorp.gov.my/courses-details/importance-of-bookkeeping-in-business": {
       "status": "changed",
@@ -401,7 +401,7 @@
         "duration",
         "level"
       ],
-      "checkedAt": "2026-11-23T10:32:09.212Z"
+      "checkedAt": "2026-11-30T11:20:01.065Z"
     },
     "https://elatih.hrdcorp.gov.my/courses-details/individual-tax-submission-and-planning-in-malaysia": {
       "status": "changed",
@@ -411,7 +411,7 @@
         "duration",
         "level"
       ],
-      "checkedAt": "2026-11-23T10:32:09.212Z"
+      "checkedAt": "2026-11-30T11:20:01.065Z"
     },
     "https://elatih.hrdcorp.gov.my/courses-details/reduce-your-tax-burden-with-effective-personal-tax-relief-strategies": {
       "status": "changed",
@@ -421,7 +421,7 @@
         "duration",
         "level"
       ],
-      "checkedAt": "2026-11-23T10:32:09.212Z"
+      "checkedAt": "2026-11-30T11:20:01.065Z"
     },
     "https://elatih.hrdcorp.gov.my/courses-details/effective-payroll-administration-in-malaysia": {
       "status": "changed",
@@ -431,7 +431,7 @@
         "duration",
         "level"
       ],
-      "checkedAt": "2026-11-23T10:32:09.212Z"
+      "checkedAt": "2026-11-30T11:20:01.065Z"
     },
     "https://elatih.hrdcorp.gov.my/courses-details/time-management": {
       "status": "changed",
@@ -441,7 +441,7 @@
         "duration",
         "level"
       ],
-      "checkedAt": "2026-11-23T10:32:09.212Z"
+      "checkedAt": "2026-11-30T11:20:01.065Z"
     },
     "https://elatih.hrdcorp.gov.my/courses-details/time-management-for-better-productivity": {
       "status": "changed",
@@ -451,7 +451,7 @@
         "duration",
         "level"
       ],
-      "checkedAt": "2026-11-23T10:32:09.212Z"
+      "checkedAt": "2026-11-30T11:20:01.065Z"
     },
     "https://elatih.hrdcorp.gov.my/courses-details/understanding-corporate-tax-in-malaysia": {
       "status": "changed",
@@ -461,7 +461,7 @@
         "duration",
         "level"
       ],
-      "checkedAt": "2026-11-23T10:32:09.212Z"
+      "checkedAt": "2026-11-30T11:20:01.065Z"
     },
     "https://elatih.hrdcorp.gov.my/courses-details/personal-income-tax-in-malaysia": {
       "status": "changed",
@@ -471,7 +471,7 @@
         "duration",
         "level"
       ],
-      "checkedAt": "2026-11-23T10:32:09.212Z"
+      "checkedAt": "2026-11-30T11:20:01.065Z"
     },
     "https://elatih.hrdcorp.gov.my/courses-details/ai-fluency-explore-generative-ai": {
       "status": "changed",
@@ -481,7 +481,7 @@
         "duration",
         "level"
       ],
-      "checkedAt": "2026-11-23T10:32:09.212Z"
+      "checkedAt": "2026-11-30T11:20:01.065Z"
     },
     "https://elatih.hrdcorp.gov.my/courses-details/machine-learning-fundamentals": {
       "status": "changed",
@@ -491,7 +491,7 @@
         "duration",
         "level"
       ],
-      "checkedAt": "2026-11-23T10:32:09.212Z"
+      "checkedAt": "2026-11-30T11:20:01.065Z"
     },
     "https://elatih.hrdcorp.gov.my/courses-details/introduction-to-machine-learning": {
       "status": "changed",
@@ -501,7 +501,7 @@
         "duration",
         "level"
       ],
-      "checkedAt": "2026-11-23T10:32:09.212Z"
+      "checkedAt": "2026-11-30T11:20:01.065Z"
     },
     "https://elatih.hrdcorp.gov.my/courses-details/chatgpt-course-uncover-the-magic-of-chatgpt-for-data-processing": {
       "status": "changed",
@@ -511,7 +511,7 @@
         "duration",
         "level"
       ],
-      "checkedAt": "2026-11-23T10:32:09.212Z"
+      "checkedAt": "2026-11-30T11:20:01.065Z"
     },
     "https://elatih.hrdcorp.gov.my/courses-details/ai-course-the-next-frontier-of-artificial-intelligence": {
       "status": "changed",
@@ -521,7 +521,7 @@
         "duration",
         "level"
       ],
-      "checkedAt": "2026-11-23T10:32:09.212Z"
+      "checkedAt": "2026-11-30T11:20:01.065Z"
     },
     "https://elatih.hrdcorp.gov.my/courses-details/artificial-intelligence-course-ai-to-enhanced-customer-engagement-via-chatbot": {
       "status": "changed",
@@ -531,7 +531,7 @@
         "duration",
         "level"
       ],
-      "checkedAt": "2026-11-23T10:32:09.212Z"
+      "checkedAt": "2026-11-30T11:20:01.065Z"
     },
     "https://elatih.hrdcorp.gov.my/courses-details/mastering-inquiry-with-chatgpt-enhance-your-research-skills-using-ai": {
       "status": "changed",
@@ -541,7 +541,7 @@
         "duration",
         "level"
       ],
-      "checkedAt": "2026-11-23T10:32:09.212Z"
+      "checkedAt": "2026-11-30T11:20:01.065Z"
     },
     "https://elatih.hrdcorp.gov.my/courses-details/intelligent-automation-course-the-power-of-intelligent-automation-in-the-workplace": {
       "status": "changed",
@@ -551,7 +551,7 @@
         "duration",
         "level"
       ],
-      "checkedAt": "2026-11-23T10:32:09.212Z"
+      "checkedAt": "2026-11-30T11:20:01.065Z"
     }
   }
 }
